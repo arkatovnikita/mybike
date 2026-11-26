@@ -1,0 +1,884 @@
+<!doctype html>
+<html
+  lang="en"
+  class="page"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <meta
+      name="description"
+      content="MyBike: city bikes that adapt to the speed you need. Compare models, explore the details and book a test ride."
+    />
+
+    <meta
+      property="og:type"
+      content="website"
+    />
+    <meta
+      property="og:site_name"
+      content="MyBike"
+    />
+    <meta
+      property="og:title"
+      content="MyBike — Take the Streets"
+    />
+    <meta
+      property="og:description"
+      content="City bikes that adapt to the speed you need. Compare models, explore the details and book a test ride."
+    />
+    <meta
+      property="og:url"
+      content="https://arkatovnikita.github.io/mybike/"
+    />
+    <meta
+      property="og:image"
+      content="https://arkatovnikita.github.io/mybike/og-image.jpg"
+    />
+    <meta
+      property="og:image:width"
+      content="1200"
+    />
+    <meta
+      property="og:image:height"
+      content="630"
+    />
+    <meta
+      property="og:image:alt"
+      content="Black road bike with the MyBike logo and the slogan Take the Streets"
+    />
+    <meta
+      name="twitter:card"
+      content="summary_large_image"
+    />
+
+    <title>MyBike</title>
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="src/images/favicon.svg"
+    />
+
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    />
+
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="src/images/hero/hero-mobile.webp"
+      imagesrcset="
+        src/images/hero/hero-mobile.webp    1x,
+        src/images/hero/hero-mobile@2x.webp 2x,
+        src/images/hero/hero-mobile@3x.webp 3x
+      "
+      media="(max-width: 743px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="src/images/hero/hero-tablet.webp"
+      imagesrcset="
+        src/images/hero/hero-tablet.webp    1x,
+        src/images/hero/hero-tablet@2x.webp 2x
+      "
+      media="(min-width: 744px) and (max-width: 959px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="src/images/hero/hero-desktop.webp"
+      imagesrcset="
+        src/images/hero/hero-desktop.webp    1x,
+        src/images/hero/hero-desktop@2x.webp 2x
+      "
+      media="(min-width: 960px) and (max-width: 1259px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="src/images/hero/hero-wide.webp"
+      imagesrcset="
+        src/images/hero/hero-wide.webp    1x,
+        src/images/hero/hero-wide@2x.webp 2x
+      "
+      media="(min-width: 1260px)"
+    />
+
+    <link
+      rel="stylesheet"
+      href="src/styles/main.scss"
+    />
+  </head>
+
+  <body class="page__body">
+    <header class="header">
+      <div class="container header__container">
+        <div class="top-bar">
+          <a
+            class="top-bar__logo-link"
+            href="#"
+          >
+            <img
+              class="top-bar__logo"
+              src="src/images/logo.svg"
+              alt="MyBike"
+              width="187"
+              height="56"
+            />
+          </a>
+
+          <div class="top-bar__actions">
+            <a
+              class="top-bar__phone"
+              href="tel:+16125550147"
+              aria-label="Call +1 (612) 555-0147"
+            >
+              <span class="top-bar__phone-number">+1 (612) 555-0147</span>
+
+              <img
+                class="top-bar__icon"
+                src="src/images/icons/phone.svg"
+                alt="Phone"
+                width="24"
+                height="24"
+              />
+            </a>
+
+            <a
+              class="top-bar__menu"
+              href="#menu"
+              aria-label="Open menu"
+            ></a>
+          </div>
+        </div>
+
+        <h1 class="header__title">Take the Streets</h1>
+      </div>
+    </header>
+
+    <aside
+      class="page__menu menu"
+      id="menu"
+    >
+      <div class="menu__top">
+        <div class="container menu__top-container">
+          <a
+            class="menu__logo-link"
+            href="#"
+          >
+            <img
+              class="menu__logo"
+              src="src/images/logo-dark.svg"
+              alt="MyBike"
+              width="187"
+              height="56"
+            />
+          </a>
+
+          <a
+            class="menu__close"
+            href="#close"
+            aria-label="Close menu"
+          ></a>
+        </div>
+      </div>
+
+      <div class="container menu__content">
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#"
+              >
+                Home
+              </a>
+            </li>
+
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#about"
+              >
+                About us
+              </a>
+            </li>
+
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#compare"
+              >
+                Compare bikes
+              </a>
+            </li>
+
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#details"
+              >
+                Details
+              </a>
+            </li>
+
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#contacts"
+              >
+                Contacts
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <a
+          class="menu__phone"
+          href="tel:+16125550147"
+        >
+          +1 (612) 555-0147
+        </a>
+
+        <a
+          class="menu__test-ride"
+          href="#contacts"
+        >
+          Book a test ride
+        </a>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section
+        class="about"
+        id="about"
+      >
+        <div class="container about__container">
+          <h2 class="about__title reveal">Move Free</h2>
+
+          <p class="about__text reveal">
+            Shift your ride, not gears. Find the fastest way to move in the city
+            as the bike adapts intuitively to power the speed you need.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="compare"
+        id="compare"
+      >
+        <div class="container">
+          <h2 class="section-title compare__title reveal">Compare Bikes</h2>
+
+          <div class="compare__products">
+            <article class="product reveal">
+              <a
+                class="product__image-link"
+                href="#"
+              >
+                <img
+                  class="product__image"
+                  src="src/images/bikes/sporty-4.webp"
+                  srcset="
+                    src/images/bikes/sporty-4.webp     392w,
+                    src/images/bikes/sporty-4@2x.webp  784w,
+                    src/images/bikes/sporty-4@3x.webp 1176w
+                  "
+                  sizes="(min-width: 1260px) 324px, (min-width: 744px) 392px, calc(100vw - 40px)"
+                  alt="Sporty 4 bike"
+                  width="392"
+                  height="316"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+
+              <h3 class="product__name">Sporty 4</h3>
+
+              <p class="product__description">
+                The iconic frame brought to a new performance height as a
+                sporty, active ride.
+              </p>
+
+              <p class="product__price">$ 2 590</p>
+            </article>
+
+            <article class="product reveal">
+              <a
+                class="product__image-link"
+                href="#"
+              >
+                <img
+                  class="product__image"
+                  src="src/images/bikes/ride-in-town-st.webp"
+                  srcset="
+                    src/images/bikes/ride-in-town-st.webp     392w,
+                    src/images/bikes/ride-in-town-st@2x.webp  784w,
+                    src/images/bikes/ride-in-town-st@3x.webp 1176w
+                  "
+                  sizes="(min-width: 1260px) 324px, (min-width: 744px) 392px, calc(100vw - 40px)"
+                  alt="Ride in town ST bike"
+                  width="392"
+                  height="319"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+
+              <h3 class="product__name">Ride in town ST</h3>
+
+              <p class="product__description">
+                An open frame for an upright riding position as the most
+                comfortable ride in town.
+              </p>
+
+              <p class="product__price">$ 2 590</p>
+            </article>
+
+            <article class="product reveal">
+              <a
+                class="product__image-link"
+                href="#"
+              >
+                <img
+                  class="product__image"
+                  src="src/images/bikes/agile-ride-3.webp"
+                  srcset="
+                    src/images/bikes/agile-ride-3.webp     392w,
+                    src/images/bikes/agile-ride-3@2x.webp  784w,
+                    src/images/bikes/agile-ride-3@3x.webp 1176w
+                  "
+                  sizes="(min-width: 1260px) 324px, (min-width: 744px) 392px, calc(100vw - 40px)"
+                  alt="Agile ride 3 bike"
+                  width="392"
+                  height="319"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+
+              <h3 class="product__name">Agile ride 3</h3>
+
+              <p class="product__description">
+                The lightweight frame that has earned its street tread as a
+                sleek, agile ride.
+              </p>
+
+              <p class="product__price">$ 2 090</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="details"
+        id="details"
+      >
+        <div class="container">
+          <h2 class="section-title details__title reveal">The Details</h2>
+
+          <div class="details__list">
+            <article class="detail reveal">
+              <div class="detail__photos">
+                <a
+                  class="detail__photo-link"
+                  href="#"
+                >
+                  <picture class="detail__picture">
+                    <source
+                      media="(min-width: 1260px)"
+                      srcset="
+                        src/images/details/auto-unlock-main-desktop.webp    1x,
+                        src/images/details/auto-unlock-main-desktop@2x.webp 2x
+                      "
+                    />
+                    <source
+                      media="(min-width: 744px)"
+                      srcset="
+                        src/images/details/auto-unlock-main-tablet.webp    392w,
+                        src/images/details/auto-unlock-main-tablet@2x.webp 784w
+                      "
+                      sizes="calc(68vw - 114px)"
+                    />
+                    <img
+                      class="detail__photo"
+                      src="src/images/details/auto-unlock-main-mobile@2x.webp"
+                      srcset="
+                        src/images/details/auto-unlock-main-mobile@2x.webp 260w,
+                        src/images/details/auto-unlock-main-mobile@4x.webp 520w
+                      "
+                      sizes="calc(50vw - 30px)"
+                      alt="Smartphone with the MyBike app on the handlebar"
+                      width="130"
+                      height="130"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                </a>
+
+                <a
+                  class="detail__photo-link"
+                  href="#"
+                >
+                  <picture class="detail__picture">
+                    <source
+                      media="(min-width: 1260px)"
+                      srcset="
+                        src/images/details/auto-unlock-side-desktop.webp    1x,
+                        src/images/details/auto-unlock-side-desktop@2x.webp 2x
+                      "
+                    />
+                    <source
+                      media="(min-width: 744px)"
+                      srcset="
+                        src/images/details/auto-unlock-side-tablet.webp    184w,
+                        src/images/details/auto-unlock-side-tablet@2x.webp 368w
+                      "
+                      sizes="calc(32vw - 54px)"
+                    />
+                    <img
+                      class="detail__photo"
+                      src="src/images/details/auto-unlock-side-mobile@2x.webp"
+                      srcset="
+                        src/images/details/auto-unlock-side-mobile@2x.webp 260w,
+                        src/images/details/auto-unlock-side-mobile@4x.webp 520w
+                      "
+                      sizes="calc(50vw - 30px)"
+                      alt="Handlebar with the brake lever"
+                      width="130"
+                      height="130"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                </a>
+              </div>
+
+              <h3 class="detail__title">Auto Unlock</h3>
+
+              <p class="detail__text">
+                The app senses when you're nearby to unlock automatically. GPS
+                tracking so you know where your bike is and can track it
+                anytime.
+              </p>
+            </article>
+
+            <article class="detail reveal">
+              <div class="detail__photos">
+                <a
+                  class="detail__photo-link"
+                  href="#"
+                >
+                  <picture class="detail__picture">
+                    <source
+                      media="(min-width: 1260px)"
+                      srcset="
+                        src/images/details/range-lights-main-desktop.webp    1x,
+                        src/images/details/range-lights-main-desktop@2x.webp 2x
+                      "
+                    />
+                    <source
+                      media="(min-width: 744px)"
+                      srcset="
+                        src/images/details/range-lights-main-tablet.webp    392w,
+                        src/images/details/range-lights-main-tablet@2x.webp 784w
+                      "
+                      sizes="calc(68vw - 114px)"
+                    />
+                    <img
+                      class="detail__photo"
+                      src="src/images/details/range-lights-main-mobile@2x.webp"
+                      srcset="
+                        src/images/details/range-lights-main-mobile@2x.webp 260w,
+                        src/images/details/range-lights-main-mobile@4x.webp 520w
+                      "
+                      sizes="calc(50vw - 30px)"
+                      alt="Bike with the rear light built into the frame"
+                      width="130"
+                      height="130"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                </a>
+
+                <a
+                  class="detail__photo-link"
+                  href="#"
+                >
+                  <picture class="detail__picture">
+                    <source
+                      media="(min-width: 1260px)"
+                      srcset="
+                        src/images/details/range-lights-side-desktop.webp    1x,
+                        src/images/details/range-lights-side-desktop@2x.webp 2x
+                      "
+                    />
+                    <source
+                      media="(min-width: 744px)"
+                      srcset="
+                        src/images/details/range-lights-side-tablet.webp    184w,
+                        src/images/details/range-lights-side-tablet@2x.webp 368w
+                      "
+                      sizes="calc(32vw - 54px)"
+                    />
+                    <img
+                      class="detail__photo"
+                      src="src/images/details/range-lights-side-mobile@2x.webp"
+                      srcset="
+                        src/images/details/range-lights-side-mobile@2x.webp 260w,
+                        src/images/details/range-lights-side-mobile@4x.webp 520w
+                      "
+                      sizes="calc(50vw - 30px)"
+                      alt="Front light built into the frame"
+                      width="130"
+                      height="130"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                </a>
+              </div>
+
+              <h3 class="detail__title">Range &amp; Integrated lights</h3>
+
+              <p class="detail__text">
+                The removable battery has up to 70km battery autonomy and weighs
+                only 2.4 kg. Lights integrated into the frame give you always-on
+                visibility day and night.
+              </p>
+            </article>
+
+            <article class="detail reveal">
+              <div class="detail__photos detail__photos--reversed">
+                <a
+                  class="detail__photo-link"
+                  href="#"
+                >
+                  <picture class="detail__picture">
+                    <source
+                      media="(min-width: 1260px)"
+                      srcset="
+                        src/images/details/brakes-side-desktop.webp    1x,
+                        src/images/details/brakes-side-desktop@2x.webp 2x
+                      "
+                    />
+                    <source
+                      media="(min-width: 744px)"
+                      srcset="
+                        src/images/details/brakes-side-tablet.webp    184w,
+                        src/images/details/brakes-side-tablet@2x.webp 368w
+                      "
+                      sizes="calc(32vw - 54px)"
+                    />
+                    <img
+                      class="detail__photo"
+                      src="src/images/details/brakes-side-mobile@2x.webp"
+                      srcset="
+                        src/images/details/brakes-side-mobile@2x.webp 256w,
+                        src/images/details/brakes-side-mobile@4x.webp 512w
+                      "
+                      sizes="calc(50vw - 30px)"
+                      alt="Hydraulic brake lever"
+                      width="130"
+                      height="130"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                </a>
+
+                <a
+                  class="detail__photo-link"
+                  href="#"
+                >
+                  <picture class="detail__picture">
+                    <source
+                      media="(min-width: 1260px)"
+                      srcset="
+                        src/images/details/brakes-main-desktop.webp    1x,
+                        src/images/details/brakes-main-desktop@2x.webp 2x
+                      "
+                    />
+                    <source
+                      media="(min-width: 744px)"
+                      srcset="
+                        src/images/details/brakes-main-tablet.webp    395w,
+                        src/images/details/brakes-main-tablet@2x.webp 790w
+                      "
+                      sizes="calc(68vw - 114px)"
+                    />
+                    <img
+                      class="detail__photo"
+                      src="src/images/details/brakes-main-mobile@2x.webp"
+                      srcset="
+                        src/images/details/brakes-main-mobile@2x.webp 261w,
+                        src/images/details/brakes-main-mobile@4x.webp 522w
+                      "
+                      sizes="calc(50vw - 30px)"
+                      alt="Lightweight frame with the kickstand"
+                      width="130"
+                      height="130"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                </a>
+              </div>
+
+              <h3 class="detail__title">
+                Hydraulic disc brakes &amp; Lightweight
+              </h3>
+
+              <p class="detail__text">
+                Brakes with total stopping power the second you make contact.
+                The removable battery has up to 70km battery autonomy and weighs
+                only 2.4 kg. Lights integrated into the frame give you always-on
+                visibility day and night.
+              </p>
+            </article>
+          </div>
+
+          <a
+            class="button details__button reveal"
+            href="#contacts"
+          >
+            Explore
+          </a>
+        </div>
+      </section>
+
+      <section
+        class="contacts"
+        id="contacts"
+      >
+        <div class="container">
+          <h2 class="section-title contacts__title reveal">Contact us</h2>
+
+          <div class="contacts__content">
+            <form
+              class="form contacts__form reveal"
+              action="#"
+              method="post"
+            >
+              <input
+                class="form__field"
+                type="text"
+                name="name"
+                placeholder="Name: John Smith"
+                aria-label="Name"
+                aria-describedby="name-error"
+                autocomplete="name"
+                minlength="2"
+                required
+              />
+
+              <p
+                class="form__error"
+                id="name-error"
+              >
+                Please enter your name
+              </p>
+
+              <input
+                class="form__field"
+                type="email"
+                name="email"
+                placeholder="Email: johnsmith@gmail.com"
+                aria-label="Email"
+                aria-describedby="email-error"
+                autocomplete="email"
+                required
+              />
+
+              <p
+                class="form__error"
+                id="email-error"
+              >
+                Please enter a valid email, e.g. johnsmith@gmail.com
+              </p>
+
+              <textarea
+                class="form__field form__field--textarea"
+                name="message"
+                placeholder="Message: I would like to book a test ride"
+                aria-label="Message"
+                aria-describedby="message-error"
+                required
+              ></textarea>
+
+              <p
+                class="form__error"
+                id="message-error"
+              >
+                Please write a message
+              </p>
+
+              <button
+                class="button form__button"
+                type="submit"
+              >
+                Send
+              </button>
+
+              <p
+                class="form__success"
+                role="status"
+              ></p>
+            </form>
+
+            <address class="contacts__info reveal">
+              <div class="contacts__item">
+                <p class="contacts__label">Phone</p>
+
+                <a
+                  class="contacts__link"
+                  href="tel:+16125550147"
+                >
+                  +1 (612) 555-0147
+                </a>
+              </div>
+
+              <div class="contacts__item">
+                <p class="contacts__label">Email</p>
+
+                <a
+                  class="contacts__link"
+                  href="mailto:hello@mybike.com"
+                >
+                  hello@mybike.com
+                </a>
+              </div>
+
+              <div class="contacts__item">
+                <p class="contacts__label">Address</p>
+
+                <a
+                  class="contacts__link"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=400+1st+Ave+N+Suite+700+Minneapolis+MN+55401"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  400 first ave.
+                  <br />
+                  suite 700
+                  <br />
+                  Minneapolis, MN 55401
+                </a>
+              </div>
+            </address>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__content">
+        <div class="footer__top">
+          <a
+            class="footer__logo-link"
+            href="#"
+          >
+            <img
+              class="footer__logo"
+              src="src/images/logo.svg"
+              alt="MyBike"
+              width="187"
+              height="56"
+              loading="lazy"
+              decoding="async"
+            />
+          </a>
+
+          <nav
+            class="footer__nav"
+            aria-label="Footer navigation"
+          >
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a
+                  class="footer__link"
+                  href="#about"
+                >
+                  About us
+                </a>
+              </li>
+
+              <li class="footer__item">
+                <a
+                  class="footer__link"
+                  href="#compare"
+                >
+                  Compare bikes
+                </a>
+              </li>
+
+              <li class="footer__item">
+                <a
+                  class="footer__link"
+                  href="#details"
+                >
+                  Details
+                </a>
+              </li>
+
+              <li class="footer__item">
+                <a
+                  class="footer__link"
+                  href="#contacts"
+                >
+                  Contacts
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="footer__contacts">
+            <a
+              class="footer__contact"
+              href="tel:+16125550147"
+            >
+              +1 (612) 555-0147
+            </a>
+
+            <a
+              class="footer__contact"
+              href="mailto:hello@mybike.com"
+            >
+              hello@mybike.com
+            </a>
+          </div>
+        </div>
+
+        <p class="footer__copyright">© 2026 MyBike. All rights reserved.</p>
+      </div>
+
+      <div class="footer__photo"></div>
+    </footer>
+    <script
+      type="module"
+      src="src/scripts/main.js"
+    ></script>
+  </body>
+</html>
