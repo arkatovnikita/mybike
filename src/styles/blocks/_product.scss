@@ -1,0 +1,50 @@
+@use '../utils' as *;
+
+.product {
+  &__image-link {
+    display: block;
+    margin-bottom: 32px;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 280 / 228;
+    object-fit: cover;
+
+    @include zoom-on-hover('.product__image-link', 1.06);
+
+    @include on-tablet {
+      aspect-ratio: 392 / 316;
+    }
+
+    @include on-desktop {
+      aspect-ratio: 324 / 256;
+    }
+  }
+
+  &__name {
+    margin: 0 0 8px;
+
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  &__description {
+    margin: 0 0 16px;
+
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+  }
+
+  &__price {
+    margin: 0;
+
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+}

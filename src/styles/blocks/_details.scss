@@ -1,0 +1,48 @@
+@use '../utils' as *;
+
+.details {
+  padding-top: 92px;
+
+  @include on-tablet {
+    padding-top: 120px;
+  }
+
+  @include on-desktop {
+    padding-top: 144px;
+  }
+
+  &__title {
+    margin-bottom: 48px;
+
+    @include on-tablet {
+      margin-bottom: 64px;
+    }
+
+    @include on-desktop {
+      margin-bottom: 48px;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    @include on-tablet {
+      gap: 48px;
+    }
+  }
+
+  &__button {
+    margin: 40px auto 0;
+
+    @include on-tablet {
+      width: 392px;
+      margin-top: 48px;
+    }
+
+    @include on-desktop {
+      width: 324px;
+    }
+  }
+}

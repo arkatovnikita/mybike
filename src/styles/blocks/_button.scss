@@ -1,0 +1,32 @@
+@use '../utils' as *;
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 56px;
+  padding: 0 48px;
+
+  font-family: $font-family;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 27px;
+  color: $color-dark;
+  text-decoration: none;
+
+  background-color: $color-white;
+  border: none;
+  border-radius: 40px;
+
+  cursor: pointer;
+  transition: box-shadow $transition-duration;
+
+  @include hover {
+    box-shadow: 1px 4px 16px rgba($color-shadow, 0.4);
+  }
+
+  &:active {
+    box-shadow: 1px 4px 16px rgba($color-shadow, 0.64);
+  }
+}

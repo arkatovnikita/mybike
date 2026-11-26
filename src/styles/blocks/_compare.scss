@@ -1,0 +1,46 @@
+@use '../utils' as *;
+
+.compare {
+  padding-top: 92px;
+
+  @include on-tablet {
+    padding-top: 132px;
+  }
+
+  @include on-desktop {
+    padding-top: 164px;
+  }
+
+  &__title {
+    margin-bottom: 48px;
+
+    @include on-desktop {
+      margin-bottom: 56px;
+    }
+  }
+
+  &__products {
+    display: grid;
+    gap: 40px;
+
+    @include on-tablet {
+      max-width: 392px;
+      margin: 0 auto;
+      gap: 48px;
+    }
+
+    @include on-desktop {
+      grid-template-columns: repeat(3, 1fr);
+      max-width: none;
+      gap: 24px;
+    }
+
+    > .reveal:nth-child(2) {
+      transition-delay: 0.15s;
+    }
+
+    > .reveal:nth-child(3) {
+      transition-delay: 0.3s;
+    }
+  }
+}

@@ -1,0 +1,18 @@
+@use '../utils' as *;
+
+.reveal {
+  @media (prefers-reduced-motion: no-preference) {
+    .page--js & {
+      opacity: 0;
+      transform: translateY(48px);
+      transition:
+        opacity 1s $animation-easing,
+        transform 1s $animation-easing;
+    }
+
+    .page--js &--visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

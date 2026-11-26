@@ -1,0 +1,45 @@
+@use '../utils' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.page {
+  min-width: 320px;
+
+  font-family: $font-family;
+  color: $color-white;
+
+  background-color: $color-dark;
+  scroll-behavior: smooth;
+
+  &:has(.page__menu:target) {
+    overflow: hidden;
+  }
+
+  &__body {
+    isolation: isolate;
+    margin: 0;
+  }
+}
+
+::selection {
+  color: $color-dark;
+  background-color: $color-white;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.main {
+  background-color: $color-dark;
+}

@@ -1,0 +1,35 @@
+@use 'vars' as *;
+
+@mixin on-tablet {
+  @media (min-width: $tablet-min-width) {
+    @content;
+  }
+}
+
+@mixin on-desktop {
+  @media (min-width: $desktop-min-width) {
+    @content;
+  }
+}
+
+@mixin hover {
+  @media (hover: hover) {
+    &:hover {
+      @content;
+    }
+  }
+}
+
+@mixin zoom-on-hover($link, $scale: 1.1) {
+  transition: transform $transition-duration;
+
+  @media (hover: hover) {
+    #{$link}:hover & {
+      transform: scale($scale);
+    }
+  }
+
+  #{$link}:focus-visible & {
+    transform: scale($scale);
+  }
+}

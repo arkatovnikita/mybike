@@ -1,0 +1,165 @@
+@use '../utils' as *;
+
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+
+  overflow: auto;
+
+  color: $color-dark;
+  background-color: $color-gray;
+
+  visibility: hidden;
+  transform: translateX(100%);
+  transition:
+    transform $animation-duration $animation-easing,
+    visibility $animation-duration;
+
+  &:target {
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  &__top {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+
+    background-color: $color-gray;
+  }
+
+  &__top-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-top: 24px;
+    padding-bottom: 24px;
+
+    @include on-tablet {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+  }
+
+  &__logo-link {
+    display: block;
+  }
+
+  &__logo {
+    display: block;
+    width: 130px;
+    height: 38px;
+
+    @include on-desktop {
+      width: 187px;
+      height: 56px;
+    }
+  }
+
+  &__close {
+    display: block;
+    width: 24px;
+    height: 24px;
+
+    background-image: url('../images/icons/close.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    @include on-tablet {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding-top: 24px;
+    padding-bottom: 48px;
+
+    @include on-tablet {
+      padding-top: 8px;
+    }
+
+    @include on-desktop {
+      padding-top: 24px;
+    }
+  }
+
+  &__phone,
+  &__test-ride {
+    font-weight: 600;
+    color: $color-dark;
+    text-decoration: none;
+
+    transition: color $transition-duration;
+
+    @include on-desktop {
+      font-weight: 700;
+    }
+
+    @include hover {
+      color: $color-white;
+    }
+  }
+
+  &__phone {
+    margin-top: 40px;
+
+    font-size: 16px;
+    line-height: 27px;
+  }
+
+  &__test-ride {
+    margin-top: 16px;
+    padding-bottom: 7px;
+
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    border-bottom: 1px solid;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .nav__item,
+    &__phone,
+    &__test-ride {
+      opacity: 0;
+      transform: translateX(-40px);
+      transition:
+        color $transition-duration,
+        opacity $animation-duration $animation-easing,
+        transform $animation-duration $animation-easing;
+    }
+
+    &:target .nav__item,
+    &:target &__phone,
+    &:target &__test-ride {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    @for $i from 1 through 5 {
+      &:target .nav__item:nth-child(#{$i}) {
+        $delay: 0.25s + $i * 0.08s;
+
+        transition-delay: 0s, $delay, $delay;
+      }
+    }
+
+    &:target &__phone {
+      transition-delay: 0s, 0.73s, 0.73s;
+    }
+
+    &:target &__test-ride {
+      transition-delay: 0s, 0.81s, 0.81s;
+    }
+  }
+}

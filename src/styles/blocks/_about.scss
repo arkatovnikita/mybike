@@ -1,0 +1,53 @@
+@use '../utils' as *;
+
+.about {
+  padding-top: 60px;
+
+  @include on-tablet {
+    padding-top: 120px;
+  }
+
+  &__container {
+    @include on-tablet {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      column-gap: 24px;
+      align-items: start;
+    }
+
+    @include on-desktop {
+      grid-template-columns: repeat(12, 1fr);
+    }
+  }
+
+  &__title {
+    margin: 0 0 32px;
+
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -1.5px;
+
+    @include on-tablet {
+      margin: 0;
+      font-size: 48px;
+    }
+
+    @include on-desktop {
+      grid-column: 1 / 6;
+      font-size: 64px;
+    }
+  }
+
+  &__text {
+    margin: 0;
+
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.4;
+
+    @include on-desktop {
+      grid-column: 6 / 12;
+    }
+  }
+}
