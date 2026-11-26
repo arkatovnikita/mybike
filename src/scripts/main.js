@@ -37,3 +37,24 @@ if (form && successMessage) {
     }, 5000);
   });
 }
+
+const phone = document.querySelector('.top-bar__phone');
+const touchScreen = window.matchMedia('(hover: none)');
+
+if (phone) {
+  phone.addEventListener('click', (event) => {
+    if (
+      touchScreen.matches &&
+      !phone.classList.contains('top-bar__phone--open')
+    ) {
+      event.preventDefault();
+      phone.classList.add('top-bar__phone--open');
+    }
+  });
+
+  document.addEventListener('click', (event) => {
+    if (!phone.contains(event.target)) {
+      phone.classList.remove('top-bar__phone--open');
+    }
+  });
+}

@@ -35,6 +35,7 @@
   }
 
   &__phone {
+    position: relative;
     display: flex;
     align-items: center;
 
@@ -45,32 +46,66 @@
   }
 
   &__phone-number {
-    display: none;
+    position: absolute;
+    top: 50%;
+    right: calc(100% + 8px);
 
-    @include on-desktop {
-      display: block;
+    padding: 8px 14px;
+    border-radius: 999px;
+
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    letter-spacing: 1px;
+    white-space: nowrap;
+
+    background-color: rgba(14, 14, 16, 0.92);
+    backdrop-filter: blur(8px);
+
+    translate: 0 -50%;
+    transform: translateX(24px);
+    clip-path: inset(0 0 0 100% round 999px);
+    transition:
+      clip-path 0.6s $animation-easing,
+      transform 0.6s $animation-easing;
+
+    @include on-tablet {
+      position: static;
 
       padding: 8px 20px 8px 0;
+      border-radius: 0;
 
-      font-size: 12px;
-      font-weight: 700;
-      line-height: 16px;
       letter-spacing: 2px;
-      white-space: nowrap;
 
-      transform: translateX(24px);
+      background-color: transparent;
+      backdrop-filter: none;
+
+      translate: none;
       clip-path: inset(0 0 0 100%);
-      transition:
-        clip-path 0.6s $animation-easing,
-        transform 0.6s $animation-easing;
     }
   }
 
-  &__phone:focus-visible &__phone-number,
-  &__phone:has(&__icon:hover, &__phone-number:hover) &__phone-number {
+  &__phone--open &__phone-number,
+  &__phone:focus-visible &__phone-number {
     transform: translateX(0);
-    clip-path: inset(0);
+    clip-path: inset(0 round 999px);
     pointer-events: auto;
+
+    @include on-tablet {
+      clip-path: inset(0);
+    }
+  }
+
+  @media (hover: hover) {
+    &__phone:has(&__icon:hover, &__phone-number:hover) &__phone-number {
+      transform: translateX(0);
+      clip-path: inset(0 round 999px);
+      pointer-events: auto;
+
+      @include on-tablet {
+        clip-path: inset(0);
+      }
+    }
   }
 
   &__icon {
