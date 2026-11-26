@@ -1,0 +1,32 @@
+{
+  "name": "mybike",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive landing page for MyBike, a city e-bike brand",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "npm run lint:styles && npm run lint:scripts && npm run format:check",
+    "lint:styles": "stylelint \"src/**/*.scss\"",
+    "lint:scripts": "eslint src/scripts",
+    "format": "prettier --write \"index.html\" \"src/**/*.{scss,js}\"",
+    "format:check": "prettier --check \"index.html\" \"src/**/*.{scss,js}\""
+  },
+  "author": "Mykyta Arkatov",
+  "license": "MIT",
+  "browserslist": [
+    "last 2 versions"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "sass": "^1.93.2",
+    "stylelint": "^16.26.1",
+    "stylelint-config-standard-scss": "^14.0.0",
+    "vite": "^6.3.6"
+  }
+}
