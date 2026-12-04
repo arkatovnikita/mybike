@@ -73,7 +73,7 @@ Every push to `main` is linted, built and deployed to GitHub Pages automatically
 
 ## Credits
 
-MyBike is a fictional brand and this is a non-commercial portfolio project. The visual design is based on a third-party Figma mockup, the photos are used for demonstration purposes only.
+MyBike is a fictional brand and this is a non-commercial portfolio project. The visual design is based on a third-party Figma mockup, the photos are used for demonstration purposes only. The Poppins font is self-hosted under the [SIL Open Font License](src/fonts/OFL.txt).
 
 ## License
 
