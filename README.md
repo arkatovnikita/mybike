@@ -35,8 +35,8 @@ Measured on the live demo with Lighthouse 12:
 
 |         | Performance | Accessibility | Best Practices | SEO |
 | ------- | ----------- | ------------- | -------------- | --- |
-| Mobile  | 90–93       | 100           | 100            | 100 |
-| Desktop | 93–94       | 100           | 100            | 100 |
+| Mobile  | 95–99       | 100           | 100            | 100 |
+| Desktop | 99–100      | 100           | 100            | 100 |
 
 ## Getting started
 
