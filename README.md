@@ -31,10 +31,12 @@ A responsive landing page for MyBike, a fictional city e-bike brand. The page pr
 
 ## Lighthouse
 
-| | Performance | Accessibility | Best Practices |
-| --- | --- | --- | --- |
-| Mobile | 93–95 | 100 | 100 |
-| Desktop | 98–99 | 100 | 100 |
+Measured on the live demo with Lighthouse 12:
+
+|         | Performance | Accessibility | Best Practices | SEO |
+| ------- | ----------- | ------------- | -------------- | --- |
+| Mobile  | 90–93       | 100           | 100            | 100 |
+| Desktop | 93–94       | 100           | 100            | 100 |
 
 ## Getting started
 
@@ -45,13 +47,13 @@ npm install
 npm run dev
 ```
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the development server |
-| `npm run build` | Build the site into `dist` |
-| `npm run preview` | Preview the production build |
-| `npm run lint` | Check styles, scripts and formatting |
-| `npm run format` | Format the code with Prettier |
+| Command           | Description                          |
+| ----------------- | ------------------------------------ |
+| `npm run dev`     | Start the development server         |
+| `npm run build`   | Build the site into `dist`           |
+| `npm run preview` | Preview the production build         |
+| `npm run lint`    | Check styles, scripts and formatting |
+| `npm run format`  | Format the code with Prettier        |
 
 Every push to `main` is linted, built and deployed to GitHub Pages automatically.
 
