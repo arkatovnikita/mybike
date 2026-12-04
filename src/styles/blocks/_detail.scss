@@ -31,7 +31,7 @@
     }
   }
 
-  &__photo-link {
+  &__photo-frame {
     display: block;
     overflow: hidden;
   }
@@ -47,7 +47,7 @@
     height: 100%;
     object-fit: cover;
 
-    @include zoom-on-hover('.detail__photo-link');
+    @include zoom-on-hover('.detail__photo-frame');
   }
 
   &__title {
